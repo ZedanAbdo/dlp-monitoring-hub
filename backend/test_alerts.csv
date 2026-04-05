@@ -1,0 +1,3 @@
+alert_id,timestamp,user_email,channel,data_type_detected,severity_source,description
+1,2026-04-05T10:00:00Z,user1@test.com,email,PAN,high,Test PAN alert
+2,2026-04-05T11:00:00Z,user2@test.com,sharepoint,PII,medium,Test PII alert

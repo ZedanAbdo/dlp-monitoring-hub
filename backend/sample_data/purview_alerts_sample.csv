@@ -1,0 +1,3 @@
+id,created_at,user,user_name,department,location,item_name,policy,severity,status,risk_level,details
+pvw-2001,2026-04-01T11:00:00Z,lina.salem@example.com,Lina Salem,Legal,Exchange Online,nda-draft.docx,confidential_document,medium,new,medium,Outbound email with sensitive document
+pvw-2002,2026-04-01T12:45:00Z,omar.nabil@example.com,Omar Nabil,HR,SharePoint Online,employee-list.xlsx,personal_data,high,in_review,high,HR roster shared with external guest
